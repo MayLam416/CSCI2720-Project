@@ -60,12 +60,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="110">
-    <venuec><![CDATA[黃泥涌公共圖書館]]></venuec>
-    <venuee><![CDATA[Wong Nai Chung Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="111">
     <venuec><![CDATA[油蔴地公共圖書館]]></venuec>
     <venuee><![CDATA[Yau Ma Tei Public Library]]></venuee>
@@ -390,12 +384,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="7203">
-    <venuec><![CDATA[尚德廣場十二生肖(廣場)]]></venuec>
-    <venuee><![CDATA[G/F, Sheung Tak (Plaza)]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="73">
     <venuec><![CDATA[牛池灣公共圖書館]]></venuec>
     <venuee><![CDATA[Ngau Chi Wan Public Library]]></venuee>
@@ -441,6 +429,12 @@
   <venue id="76">
     <venuec><![CDATA[南丫島北段公共圖書館]]></venuec>
     <venuee><![CDATA[North Lamma Public Library]]></venuee>
+    <latitude />
+    <longitude />
+  </venue>
+  <venue id="7652">
+    <venuec><![CDATA[大坑東社區中心]]></venuec>
+    <venuee><![CDATA[Tai Hang Tung Community Centre]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -519,6 +513,12 @@
   <venue id="79">
     <venuec><![CDATA[坪洲公共圖書館]]></venuec>
     <venuee><![CDATA[Peng Chau Public Library]]></venuee>
+    <latitude />
+    <longitude />
+  </venue>
+  <venue id="7945">
+    <venuec><![CDATA[康城社區會堂]]></venuec>
+    <venuee><![CDATA[Lohas Park Community Hall]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -642,12 +642,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="8338">
-    <venuec><![CDATA[黃大仙區內場地]]></venuec>
-    <venuee><![CDATA[Venues in Wong Tai Sin district]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="8339">
     <venuec><![CDATA[油尖旺區內場地]]></venuec>
     <venuee><![CDATA[Venues in Yau Tsim Mong district]]></venuee>
@@ -660,21 +654,15 @@
     <latitude />
     <longitude />
   </venue>
+  <venue id="8342">
+    <venuec><![CDATA[北區區內場地]]></venuec>
+    <venuee><![CDATA[Venues in North district]]></venuee>
+    <latitude />
+    <longitude />
+  </venue>
   <venue id="8346">
     <venuec><![CDATA[荃灣區內場地]]></venuec>
     <venuee><![CDATA[Venues in Tsuen Wan district]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="8347">
-    <venuec><![CDATA[屯門區內場地]]></venuec>
-    <venuee><![CDATA[Venues in Tuen Mun district]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="8348">
-    <venuec><![CDATA[元朗區內場地]]></venuec>
-    <venuee><![CDATA[Venues in Yuen Long district]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -713,12 +701,6 @@
     <venuee><![CDATA[Kwai Tsing Theatre (Black Box Theatre)]]></venuee>
     <latitude><![CDATA[22.35665]]></latitude>
     <longitude><![CDATA[114.12623]]></longitude>
-  </venue>
-  <venue id="87210045">
-    <venuec><![CDATA[荃灣大會堂 (演奏廳)]]></venuec>
-    <venuee><![CDATA[Tsuen Wan Town Hall (Auditorium)]]></venuee>
-    <latitude><![CDATA[22.37109]]></latitude>
-    <longitude><![CDATA[114.11277]]></longitude>
   </venue>
   <venue id="87310051">
     <venuec><![CDATA[元朗劇院 (演藝廳)]]></venuec>

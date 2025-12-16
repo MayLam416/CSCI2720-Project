@@ -23,6 +23,7 @@ function LocationDetail() {
   const [error, setError] = useState('');
   const [isFavorited, setIsFavorited] = useState(false);
   const [favoriteLoading, setFavoriteLoading] = useState(false);
+  const [descriptionStates, setDescriptionStates] = useState({});
 
   useEffect(() => {
     fetchLocationDetails();
@@ -69,6 +70,14 @@ function LocationDetail() {
       setFavoriteLoading(false);
     }
   };
+
+  const toggleDescription = (eventId) => {
+    setDescriptionStates(prev => ({
+      ...prev,
+      [eventId]: !prev[eventId]
+    }));
+  };
+
 
   if (loading) return <div className="loading">Loading location details...</div>;
 
@@ -152,42 +161,38 @@ function LocationDetail() {
                 </tr>
               </thead>
               <tbody>
-                {events.map(event => (
-                  <tr key={event._id} className="event-row">
-                    <td className="event-title">{event.title}</td>
-                    <td className="event-date">{event.date}</td>
-                    <td className="event-presenter">{event.presenter || '-'}</td>
-                    <td className="event-description">
-                      {event.description ? (
-                        <div className="description-container">
-                          {event.description.length > 100 ? (
-                            <>
-                              {event.description.substring(0, 100)}...
-                              <span className="show-more-btn" onClick={() => {
-                                const descElement = document.querySelector(`#desc-${event._id}`);
-                                if (descElement) {
-                                  descElement.textContent = event.description;
-                                  descElement.parentElement.querySelector('.show-more-btn').style.display = 'none';
-                                  descElement.parentElement.querySelector('.show-less-btn').style.display = 'inline';
-                                }
-                              }}>Show more</span>
-                              <span className="show-less-btn" style={{display: 'none'}} onClick={() => {
-                                const descElement = document.querySelector(`#desc-${event._id}`);
-                                if (descElement) {
-                                  descElement.textContent = event.description.substring(0, 100) + '...';
-                                  descElement.parentElement.querySelector('.show-more-btn').style.display = 'inline';
-                                  descElement.parentElement.querySelector('.show-less-btn').style.display = 'none';
-                                }
-                              }}>Show less</span>
-                            </>
-                          ) : event.description}
-                        </div>
-                      ) : '-'}
-                    </td>
-                    <td className="event-price">{event.price || 'Free'}</td>
-                    <td className="event-age-limit">{event.ageLimit || 'All ages'}</td>
-                  </tr>
-                ))}
+                {events.map(event => {
+                  const isExpanded = descriptionStates[event._id] || false;
+                  return (
+                    <tr key={event._id} className="event-row">
+                      <td className="event-title">{event.title}</td>
+                      <td className="event-date">{event.date}</td>
+                      <td className="event-presenter">{event.presenter || '-'}</td>
+                      <td className="event-description">
+                        {event.description ? (
+                          <div className="description-container">
+                            <span className="description-text">
+                              {isExpanded 
+                                ? event.description 
+                                : event.description.substring(0, 100) + '...'
+                              }
+                            </span>
+                            {event.description.length > 100 && (
+                              <button 
+                                className={`toggle-btn ${isExpanded ? 'show-less-btn' : 'show-more-btn'}`}
+                                onClick={() => toggleDescription(event._id)}
+                              >
+                                {isExpanded ? 'Show less' : 'Show more'}
+                              </button>
+                            )}
+                          </div>
+                        ) : '-'}
+                      </td>
+                      <td className="event-price">{event.price || 'Free'}</td>
+                      <td className="event-age-limit">{event.ageLimit || 'All ages'}</td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>

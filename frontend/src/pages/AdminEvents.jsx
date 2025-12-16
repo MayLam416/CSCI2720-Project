@@ -212,7 +212,7 @@ function AdminEvents() {
           <div className="form-group">
             <label>Date:</label>
             <input
-              type="date"
+              type="text"
               name="date"
               value={formData.date}
               onChange={handleInputChange}
@@ -284,7 +284,7 @@ function AdminEvents() {
           <div className="form-group">
             <label>URL:</label>
             <input
-              type="url"
+              type="text"
               name="url"
               value={formData.url}
               onChange={handleInputChange}
@@ -317,7 +317,7 @@ function AdminEvents() {
           <div className="form-group">
             <label>Date:</label>
             <input
-              type="date"
+              type="text"
               name="date"
               value={editForm.date}
               onChange={handleEditInputChange}
@@ -385,7 +385,7 @@ function AdminEvents() {
           <div className="form-group">
             <label>URL:</label>
             <input
-              type="url"
+              type="text"
               name="url"
               value={editForm.url}
               onChange={handleEditInputChange}

@@ -379,7 +379,10 @@ color: #f5f5f5;
 }
 
 .events-table .event-date {
-white-space: nowrap;
+max-width: 300px;
+word-wrap: break-word;
+overflow-wrap: break-word;  
+white-space: normal;        
 color: #6c757d;
 }
 
